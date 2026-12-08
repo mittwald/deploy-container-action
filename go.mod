@@ -8,7 +8,7 @@ require (
 )
 
 require (
-	github.com/mittwald/api-client-go v0.2.254
+	github.com/mittwald/api-client-go v0.2.255
 	github.com/stretchr/testify v1.12.1
 )
 
